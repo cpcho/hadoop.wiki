@@ -4,3 +4,4 @@ https://app.linuxacademy.com/hands-on-labs/cbda1fbf-6c65-439c-b284-ed96ef0e1f9d?
 
 https://linuxacademy.com/cp/modules/view/id/224
 
+https://cwiki.apache.org/confluence/display/Hive/GettingStarted#GettingStarted-BuildingHivefromSource
