@@ -3,7 +3,7 @@
 
 * http://www.linfo.org/etc_fstab.html
 
-* https://forums.aws.amazon.com/thread.jspa?messageID=892683#892683
+### AWS
 
 * https://forums.aws.amazon.com/thread.jspa?messageID=892683&#892683
 
@@ -11,6 +11,7 @@
 
 * https://linuxacademy.com/cp/modules/view/id/224
 
+### Hadoop
 * https://cwiki.apache.org/confluence/display/Hive/GettingStarted#GettingStarted-BuildingHivefromSource
 
 ### JSON Payload
